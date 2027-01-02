@@ -1,5 +1,4 @@
-# UMN_DASHBIRD_MANAGED_PERSONAL_RUNNER
-name: UMN Personal Runner
+# UMN_DASHBIRD_MANAGED_PERSONAL_RUNNER\nname: UMN Personal Runner
 run-name: UMN Personal Runner — ${{ inputs.request_id }} — AVX512 retries left ${{ inputs.avx512_retries_remaining }}
 
 'on':
